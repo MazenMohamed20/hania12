@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/5-repo-al-qalb.png" alt="al-qalb" width="100%">
+  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/22-repo-al-qalb.png" alt="al-qalb" width="100%">
 </p>
 
 # Al-Qalb (هنيّة)
@@ -61,4 +61,5 @@ The dev server runs on port 3000. `env.example` shows `GEMINI_API_KEY` and `APP_
 ## Author
 
 Mazen Mohamed Fayez, [@MazenMohamed20](https://github.com/MazenMohamed20)
+
 
