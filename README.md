@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/5-repo-al-qalb.png" alt="al-qalb" width="100%">
+</p>
+
 # Al-Qalb (هنيّة)
 
 A small Arabic-first React app with a home screen, a Quran reading screen and a page of duas (supplications) for the deceased.
@@ -57,3 +61,4 @@ The dev server runs on port 3000. `env.example` shows `GEMINI_API_KEY` and `APP_
 ## Author
 
 Mazen Mohamed Fayez, [@MazenMohamed20](https://github.com/MazenMohamed20)
+
